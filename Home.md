@@ -7,3 +7,7 @@
 (http://www.music.mcgill.ca/~ich/classes/mumt621_11/final%20projects/Final%20project%202009/francois/Final_Project_Report.pdf)
 * [CNN's for music classification, published using Million Song Database]
 (http://ismir2011.ismir.net/papers/PS6-3.pdf)
+
+Potential data sources
+-http://freemusicarchive.org/faq
+-https://www.jamendo.com
