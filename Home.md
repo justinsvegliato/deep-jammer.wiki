@@ -4,4 +4,4 @@ Justin's:
 
 Sam's:
 * [Wavelets for music reference]
-http://www.music.mcgill.ca/~ich/classes/mumt621_11/final%20projects/Final%20project%202009/francois/Final_Project_Report.pdf
+(http://www.music.mcgill.ca/~ich/classes/mumt621_11/final%20projects/Final%20project%202009/francois/Final_Project_Report.pdf)
