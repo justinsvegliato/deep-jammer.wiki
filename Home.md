@@ -9,5 +9,5 @@
 (http://ismir2011.ismir.net/papers/PS6-3.pdf)
 
 Potential data sources
--http://freemusicarchive.org/faq
--https://www.jamendo.com
+* http://freemusicarchive.org/faq
+* https://www.jamendo.com
