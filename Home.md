@@ -1,1 +1,2 @@
-Welcome to the deep-jammer wiki!
+# Links
+* [Sequence Classification with LSTM Recurrent Neural Networks in Python with Keras](http://machinelearningmastery.com/sequence-classification-lstm-recurrent-neural-networks-python-keras/)
