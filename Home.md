@@ -8,6 +8,6 @@
 * [CNN's for music classification, published using Million Song Database]
 (http://ismir2011.ismir.net/papers/PS6-3.pdf)
 
-Potential data sources
+### Potential data sources
 * http://freemusicarchive.org/faq
 * https://www.jamendo.com
